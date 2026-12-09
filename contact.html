@@ -1,44 +1,69 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Form</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <h1>Contact form</h1>
-    <nav><a href="index.html">← Back to home</a></nav>
-    <main>
-      <section>
-        <h2>Write to us</h2>
-        <p>Use this form to send us a message about the website.</p>
 
-        <form>
-          <p>
-            <label for="name">Name:</label><br>
-            <input type="text" id="name" name="name" required>
-          </p>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oswald:wght@400..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
 
-          <p>
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email" required>
-          </p>
+<body>
+  <nav>
+    <div>
+      <a href="index.html">← Back to home</a>
+    </div>
+    <div>
+      <a href="index.html#History">History</a>
+      <a href="index.html#Stadium">Stadium</a>
+      <a href="index.html#Trophies">Trophies</a>
+      <a href="index.html#Derby">The Seville Derby</a>
+    </div>
+  </nav>
 
-          <p>
-            <label for="message">Message:</label><br>
-            <textarea id="message" name="message" rows="6" cols="40" required></textarea>
-          </p>
+  <h1>Contact form</h1>
 
-          <button type="submit">Send</button>
-        </form>
-      </section>
-    </main>
-    <footer>
-      <p>© 2026 Manuel Aguilar</p>
-    </footer>
-  </body>
+  <main>
+    <section class="caja">
+      <h2>Write to us</h2>
+      <p>Use this form to send us a message about the website.</p>
+      <p>Please fill in your name, email and comment below.</p>
+
+      <form>
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="6" cols="40" required></textarea>
+        </p>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <a href="https://hits.sh/maguilar2009-SFC.github.io/">
+    <img src="https://hits.sh/maguilar2009-SFC.github.io.svg?label=Page%20loads" alt="Website hit counter">
+  </a></p>
+    <p>Sources:
+      <a href="https://en.wikipedia.org/wiki/Sevilla_FC" target="_blank" rel="noopener noreferrer">Sevilla FC Wikipedia</a> |
+      <a href="https://www.uefa.com/uefaeuropaleague/" target="_blank" rel="noopener noreferrer">UEFA Europa League</a>
+    </p>
+  </footer>
+</body>
+
 </html>
